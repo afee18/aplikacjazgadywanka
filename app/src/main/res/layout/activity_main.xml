@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    >
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:layout_width="match_parent"
+        android:layout_height="67sp"
+        app:title="Zgadywanka"
+        android:background="@color/accent"
+        app:titleTextColor="#fff"
+        />
+
+    <LinearLayout
+        android:id="@+id/grid"
+        android:layout_gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="12sp"
+        />
+
+    <TextView
+        android:layout_marginTop="12sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Dlugosc zgadywanki"
+        android:textSize="20sp"
+        android:textColor="#000"
+        />
+
+
+    <com.google.android.material.slider.Slider
+        android:id="@+id/sliderinkton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:value="3"
+        android:valueFrom="3"
+        android:valueTo="10"
+        android:stepSize="1"
+        />
+
+
+    <Button
+        android:id="@+id/rozpocznij"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rozpocznij"
+        android:layout_gravity="center"
+        android:gravity="center"
+        />
+
+</LinearLayout>
